@@ -1,0 +1,7 @@
+ultralytics==8.3.0
+streamlit==1.41.1
+roboflow
+opencv-python-headless
+Pillow
+PyYAML
+pandas
